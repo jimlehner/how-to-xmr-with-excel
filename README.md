@@ -8,7 +8,8 @@ To take the course visit [How to Build an XmR Chart (with Excel)](https://store.
 ## How to Build an XmR Chart (with Excel) - PDF and EPUB
 An EPUB and PDF that can be downloaded for FREE at (store.brokenquality.com)[https://store.brokenquality.com/b/how-to-xmr-with-excel].
 
-![](figures/how_to_xmr_excel_cover.png)
+<!-- ![](figures/how_to_xmr_excel_cover.png) -->
+<img src="figures/how_to_xmr_excel_cover.png" width="400">
 
 ## About the Course
 This course introduces a six step process for constructing an XmR chart in Microsoft Excel. It is broken into two phases.
