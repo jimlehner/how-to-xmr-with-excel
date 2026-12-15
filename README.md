@@ -3,7 +3,8 @@ This repository contains the supporting material and files for the Broken Qualit
 
 To take the course visit [How to Build an XmR Chart (with Excel)](https://store.brokenquality.com/b/how-to-xmr-course).
 
-![](figures/how_to_xmr_logo.png)
+<!-- ![](figures/how_to_xmr_logo.png) -->
+<img src="figures/how_to_xmr_logo.png" width="400">
 
 ## How to Build an XmR Chart (with Excel) - PDF and EPUB
 An EPUB and PDF that can be downloaded for FREE at (store.brokenquality.com)[https://store.brokenquality.com/b/how-to-xmr-with-excel].
