@@ -35,12 +35,12 @@ This course uses raw GitHub links to import data into Excel using Power Query. T
     4. Your browswer will display the file contents directly
     5. Copy the URL from the address bar
 
-To The raw GitHub links for the data used in the course are below. 
+To The raw GitHub links for the data used in the course are below. These raw links can be copied and pasted into Excel's **From Web** dialogue box to load the data using Power Query.
 
-- Cellex cell voltage data:
-- Milikan's electron charge observations:
-- Silicon wafer thickness data:
-- Steel rod tensile strength data:
+- Cellex cell voltage data: https://raw.githubusercontent.com/jimlehner/how-to-xmr-with-excel/refs/heads/main/data/cellex_cell_voltage.csv
+- Milikan's electron charge observations: https://raw.githubusercontent.com/jimlehner/how-to-xmr-with-excel/refs/heads/main/data/milikans_electron_charge_observations.csv
+- Silicon wafer thickness data: https://raw.githubusercontent.com/jimlehner/how-to-xmr-with-excel/refs/heads/main/data/silicon_wafer_thickness.csv
+- Steel rod tensile strength data: https://raw.githubusercontent.com/jimlehner/how-to-xmr-with-excel/refs/heads/main/data/steel_rod_tensile_strength.csv
 
 ## Repository Contents
 The repository contains the data, figures, and README associated with this course. For currated video and Excel workbooks sign up at [How to Build an XmR Chart (with Excel)](https://store.brokenquality.com/b/how-to-xmr-course).
